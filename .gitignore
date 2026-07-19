@@ -1,0 +1,33 @@
+# Gradle
+.gradle/
+build/
+out/
+repo/
+
+# Minecraft run directories
+run/
+run-client/
+run-server/
+run-data/
+
+# IDEs
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and crash reports
+*.log
+crash-reports/
+logs/
+
+# Local secrets
+*.env
+*.keystore
+*.jks

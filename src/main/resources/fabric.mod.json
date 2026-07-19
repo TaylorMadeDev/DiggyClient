@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "${mod_id}",
+  "version": "${mod_version}",
+  "name": "${mod_name}",
+  "description": "${mod_description}",
+  "authors": [
+    "${mod_authors}"
+  ],
+  "contact": {
+    "sources": "https://github.com/TaylorMadeDev/DiggyClient",
+    "issues": "https://github.com/TaylorMadeDev/DiggyClient/issues"
+  },
+  "license": "${mod_license}",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.taylormade.diggyclient.DiggyClient"
+    ]
+  },
+  "mixins": [
+    "diggyclient.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.2",
+    "minecraft": ">=26.1 <26.2",
+    "java": ">=25",
+    "fabric-api": ">=0.149.0",
+    "modernui": ">=3.13.0"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "package": "dev.taylormade.diggyclient.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "LivingEntityMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
