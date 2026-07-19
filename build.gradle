@@ -44,6 +44,8 @@ dependencies {
     implementation "net.fabricmc:fabric-loader:${fabric_loader_version}"
     implementation "net.fabricmc.fabric-api:fabric-api:${fabric_api_version}"
     implementation "fuzs.forgeconfigapiport:forgeconfigapiport-fabric:${forge_config_api_port_version}"
+    implementation "dev.icyllis:modernui-core:${modernui_core_version}"
+    implementation "icyllis.modernui:ModernUI-Markflow:${modernui_markflow_version}"
     implementation "icyllis.modernui:ModernUI-Fabric:${modernui_fabric_version}"
 }
 
@@ -61,6 +63,36 @@ tasks.named('processResources', ProcessResources).configure {
 
     filesMatching(['fabric.mod.json', 'pack.mcmeta']) {
         expand replaceProperties + [project: project]
+    }
+
+    from('assets') {
+        include 'CaslonBold.ttf'
+        into 'assets/diggyclient/font'
+        rename { 'caslon_bold.ttf' }
+    }
+
+    from('assets') {
+        include 'FontAwesomeFreeSolid.ttf'
+        into 'assets/diggyclient/font'
+        rename { 'fontawesome_solid.ttf' }
+    }
+
+    from('assets') {
+        include 'FONT-AWESOME-LICENSE.txt'
+        into 'META-INF/licenses'
+        rename { 'font-awesome.txt' }
+    }
+
+    from('assets') {
+        include 'Clouds.png', 'Mountains.png', 'SketchCircle.png', 'Petalbranch.png',
+            'RedLine.png', 'TorriGate.png', 'Village.png'
+        into 'assets/diggyclient/textures/ui'
+        rename { it.toLowerCase(Locale.ROOT) }
+    }
+
+    from('assets/Petals') {
+        include 'petal*.png'
+        into 'assets/diggyclient/textures/ui/petals'
     }
 }
 

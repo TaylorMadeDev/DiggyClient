@@ -11,7 +11,7 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 @Mixin(LivingEntity.class)
 public abstract class LivingEntityMixin {
     @Inject(method = "causeFallDamage", at = @At("HEAD"), cancellable = true)
-    private void diggyclient$cancelLocalPlayerFallDamage(float distance, float damageMultiplier, net.minecraft.world.damagesource.DamageSource damageSource, CallbackInfoReturnable<Boolean> cir) {
+    private void diggyclient$cancelLocalPlayerFallDamage(double distance, float damageMultiplier, net.minecraft.world.damagesource.DamageSource damageSource, CallbackInfoReturnable<Boolean> cir) {
         Minecraft minecraft = Minecraft.getInstance();
         if (FeatureManager.NO_FALL.isEnabled() && minecraft.player == (Object) this && minecraft.hasSingleplayerServer()) {
             cir.setReturnValue(false);

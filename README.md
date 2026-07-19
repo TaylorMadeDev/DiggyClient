@@ -1,6 +1,6 @@
-# DiggyClient
+# Kisura Client
 
-DiggyClient is a Fabric client base for a singleplayer Minecraft world. It uses Modern UI for Minecraft as a client dependency and starts with a small feature system, keybinds, and two starter modules:
+Kisura Client is a Fabric client base for a singleplayer Minecraft world. It uses Modern UI for Minecraft as a client dependency and starts with a small feature system, keybinds, and two starter modules:
 
 - No Fall: cancels fall damage while enabled.
 - Ore Xray: toggleable starter module with a dedicated renderer extension point for the Minecraft `26.1.2` render API.
@@ -19,8 +19,11 @@ This project is intended for local singleplayer use only. Do not use it on serve
 
 - `N`: toggle No Fall
 - `X`: toggle Ore Xray
+- `U`: open or close the Kisura Client menu
 
-The starter base polls these keys directly on the client tick. Controls-menu registration can be added once the Fabric keybinding helper for this Minecraft line is pinned.
+The custom title screen includes an **Open Kisura Client** action for quick UI testing.
+
+These controls are registered with Fabric and can be changed from Minecraft's keybind settings.
 
 ## Development
 
@@ -39,7 +42,7 @@ On Windows PowerShell:
 ## Project Layout
 
 - `src/main/java/dev/taylormade/diggyclient/DiggyClient.java`: Fabric client entrypoint.
-- `src/main/java/dev/taylormade/diggyclient/client/ClientEvents.java`: keybind and event wiring.
+- `src/main/java/dev/taylormade/diggyclient/client/gui/`: Kisura title screen, client menu, settings drawer, and UI theme.
 - `src/main/java/dev/taylormade/diggyclient/client/feature/`: feature toggles.
 - `src/main/java/dev/taylormade/diggyclient/client/render/`: ore overlay rendering.
 - `src/main/resources/fabric.mod.json`: Fabric metadata and Modern UI dependency declaration.

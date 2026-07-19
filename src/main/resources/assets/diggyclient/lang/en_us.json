@@ -1,5 +1,7 @@
 {
-  "key.categories.diggyclient": "DiggyClient",
+  "key.categories.diggyclient": "Kisura Client",
+  "key.categories.diggyclient.main": "Kisura Client",
+  "key.diggyclient.open_menu": "Open Kisura Client",
   "key.diggyclient.toggle_no_fall": "Toggle No Fall",
   "key.diggyclient.toggle_xray": "Toggle Ore Xray"
 }
