@@ -27,6 +27,7 @@ Use `.\gradlew.bat` for Windows PowerShell.
 - Open the in-game UI, open and close the settings sidebar, and confirm the Minecraft world is not darkened behind the panels.
 - Verify Font Awesome icons render correctly, existing modules and keybinds still work, and panels remain usable at different resolutions.
 - Check the game log for new visual, input, resource, or runtime errors.
+- Confirm custom client screens use Modern UI views, widgets, and anti-aliased drawables instead of hand-built `GuiGraphicsExtractor.fill(...)` rounded shapes.
 - Do not claim computer-use testing was completed unless the client was actually launched and exercised through `[@Computer](plugin://computer-use@openai-bundled)`.
 
 ## Coding Guidelines
